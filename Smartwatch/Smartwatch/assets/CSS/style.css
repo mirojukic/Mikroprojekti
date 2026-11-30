@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body,
+html {
+    background: #0a1a32;
+    background-color: #0a1a32;
+    color: #fff;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    line-height: normal;
+}
+
+main {
+    margin-top: 60px;
+    margin-right: 92px;
+    margin-left: 200px;
+}
+
+header {
+    height: 56px;
+}
+
+.logo {
+    height: auto;
+    width: 228px;
+}
+
+nav {
+    display: flex;
+    display: inherit;
+    align-items: flex-start;
+    column-gap: 48px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero {
+    margin-top: 11px;
+}
+
+h1,
+.hero-text {
+    font-size: 100px;
+    font-weight: 700;
+}
+
+.hero-left {
+    margin-top: 101px;
+}
+
+h6 {
+    color: #ef9c9c;
+    font-size: 30px;
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 15px;
+    margin-bottom: 46px;
+}
+
+.hero-text-left > p {
+    color: #d8d8d8;
+    text-align: justify;
+    font-size: 20px;
+    font-weight: 300;
+    max-width: 532px;
+}
+
+.watch-holder {
+    margin-top: 82px;
+    display: flex;
+    column-gap: 42px;
+}
+
+.watch {
+    border-radius: 41px;
+    background: #2b3544;
+    box-shadow: 0 0 50px 0 rgba(0, 0, 0, 0.10);
+    width: 306px;
+    height: 372px;
+}
+
+.watch > h3
+{
+    margin-top: 17px;
+    margin-left: 88px;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: -16px;
+}
+
+.watch > span {
+    margin-top: -20px;
+    font-size: 20px;
+    font-weight: 200;
+    margin-left: 145px;
+}
