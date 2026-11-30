@@ -1,0 +1,104 @@
+body {
+    background-color: #292929;
+    color: white;
+    font-family: Arial;
+}
+
+header {
+    background-color: #292929;
+}
+
+header h1 {
+    color: orange;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: #292929;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero h6 {
+    color: orange;
+}
+
+.hero p {
+    color: lightgray;
+}
+
+.hero img {
+    width: 300px;
+}
+
+
+button {
+    background-color: orange;
+    color: white;
+}
+
+
+.about-me {
+    background-color: #292929;
+}
+
+.am-left h2 {
+    color: white;
+}
+
+.am-right p {
+    color: lightgray;
+}
+
+
+.services {
+    background-color: #292929;
+}
+
+.s-left p {
+    color: lightgray;
+}
+
+.blue {
+    background-color: #287394;
+}
+
+.yellow {
+    background-color: #96752b;
+}
+
+.purple {
+    background-color: #853080;
+}
+
+.green {
+    background-color: #147d40;
+}
+
+.s-right img {
+    width: 40px;
+}
+
+.contact-me {
+    background-color: #292929;
+}
+
+.c-left a {
+    color: lightgray;
+}
+
+.c-right input {
+    background-color: #353535;
+    color: white;
+}
+
+.c-right textarea {
+    background-color: #353535;
+    color: white;
+}
